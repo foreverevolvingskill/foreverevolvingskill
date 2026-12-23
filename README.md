@@ -1,25 +1,37 @@
-![Forever Evolving Skill: Talk. Get a reel.](banner.png)
+<a href="https://foreverevolvingskill.com"><img src="link-preview.png" alt="Forever Evolving Skill. Talk. Get a reel." width="100%"></a>
 
-## Talk. Get a reel.
+# Talk. Get a reel.
 
-Forever Evolving Skill is a skill for Claude Code. You say one idea, it shows you a numbered frame for every scene, you tell those frames as a story, and it renders a vertical reel on your own computer.
+**Forever Evolving Skill** is a plugin for Claude Code. You say one idea and get a finished vertical reel, made on your own computer.
 
-<img src="sketchboard.png" alt="A real preview from the skill: five numbered frames for a burger place reel, in orange glowing lines" width="320">
+**Launching 7 January 2027.** The countdown is at [foreverevolvingskill.com](https://foreverevolvingskill.com).
 
-*A real preview the skill made for "a reel about my burger place".*
+## What it does
 
-### What it does
-
-- **Buttons or talk.** Each step is one short question and a few choices. No editing, no timeline.
-- **Ready objects.** Over 7,000 line icons and small 3D props, so it picks instead of drawing from scratch.
+- **Ready objects.** Over 7,000 icons and small 3D props, so it picks instead of drawing from scratch.
+- **Objects that move.** A car drives, a burger drops together in layers, a plane lifts off.
 - **Sound included.** Piano music and sound effects ship with it.
 - **Checks its own work.** Every reel is checked for empty frames, frozen moments and sound before you see it.
-- **Runs on your computer.** The free edition sends nothing anywhere.
 
-### Status
+<img src="reel-frames.png" alt="Ten real frames from two reels. Top row, solid 3D: a burger, a tomato, two blocks of cheese, a taxi, a plane. Bottom row, glowing green lines: a sauce bottle, a taxi, two jars, headphones, a flower." width="100%">
 
-The free edition is being prepared for release here. A premium edition, with your own brand and updates that come from real results, is built and not yet on sale.
+*Real frames from two reels the skill made. Top: the solid 3D look. Bottom: the glowing-line look.*
 
-[foreverevolvingskill.com](https://foreverevolvingskill.com)
+## How it works
+
+1. Say one idea, out loud or typed.
+2. It shows a numbered preview frame for every scene.
+3. Change anything with a button or by talking.
+4. It makes the finished video on your computer.
+
+## Editions
+
+A free edition comes out at launch. Premium can be pre-ordered on [the site](https://foreverevolvingskill.com) and arrives on 1 January 2027.
+
+## What you need
+
+- A paid Claude plan with Claude Code.
+- Node.js.
+- Built and tested on Windows 11. Not yet tested on a Mac.
 
 <sub>An independent product. Not made by or affiliated with Anthropic.</sub>
