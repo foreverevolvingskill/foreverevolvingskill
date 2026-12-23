@@ -26,7 +26,7 @@
 
 ## Editions
 
-A free edition comes out at launch. Premium can be pre-ordered on [the site](https://foreverevolvingskill.com) and arrives on 1 January 2027.
+A free edition comes out at launch. Premium goes first to pre-order buyers, on 1 January 2027. Pre-orders are not open yet; they will open on [the site](https://foreverevolvingskill.com).
 
 ## What you need
 
