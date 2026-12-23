@@ -32,6 +32,6 @@ A free edition comes out at launch. Premium goes first to pre-order buyers, on 1
 
 - A paid Claude plan with Claude Code.
 - Node.js.
-- Built and tested on Windows 11. Also tested on a Mac.
+- Tested on both Windows and Mac.
 
 <sub>An independent product. Not made by or affiliated with Anthropic.</sub>
